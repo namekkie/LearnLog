@@ -77,3 +77,6 @@
 
 ## 3.非機能要件
 [非機能要求グレード](https://www.ipa.go.jp/archive/digital/iot-en-ci/jyouryuu/hikinou/ent03-b.html)
+
+## 参考
+[USDMクイックガイド](https://www.juse.or.jp/sqip/workshop/report/attachs/2013/sqip6-d-1.pdf)
